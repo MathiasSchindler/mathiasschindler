@@ -1,3 +1,4 @@
+<img width="100" height="100" alt="badge" src="https://github.com/user-attachments/assets/8c0a5bcb-64c9-422e-95f0-afa95a2acac5" />
 ## Hi there 👋
 
 <!--
